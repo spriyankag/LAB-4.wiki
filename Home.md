@@ -23,9 +23,13 @@
 ![](https://github.com/spriyankag/LAB-4/blob/master/Documentation/Screen%20Shot%202018-03-14%20at%2010.36.02%20PM.png)
 
 6.Used Cordova Android Ionic plugin and deployed into android phone.
+
 7.Used Karma and Jasmine unit test cases to validate the following.
+
     a)Mobile Number - Mobile number must contain exactly 10 digits and Zero must not be the first digit
+
     b)Email ID      - EmailID must contain "@" symbol
+
     c)Password      - Password must exceed 3 characters
 
 ![](https://github.com/spriyankag/LAB-4/blob/master/Documentation/Screen%20Shot%202018-03-14%20at%2010.29.31%20PM.png)
