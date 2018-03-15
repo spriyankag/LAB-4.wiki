@@ -26,7 +26,8 @@
 
 7.Used Karma and Jasmine unit test cases to validate the following.
 
-    a)Mobile Number - Mobile number must contain exactly 10 digits and Zero must not be the first digit
+    a)Mobile Number - Mobile number must contain exactly 10 digits and Zero 
+                      must not be the first digit
 
     b)Email ID      - EmailID must contain "@" symbol
 
